@@ -2,6 +2,7 @@
     --primary-color: #415A51;
     --secondary-color: #e1c89b;
     --accent-color: #587e70;
+    --accent-color2: #f7efdf;
 }
 
 * {
@@ -42,7 +43,7 @@ hr {
 }
 
 #button{
-    margin: 3em 0;
+    margin: 2.4em 0;
 }
 
 #button:hover{
@@ -57,6 +58,7 @@ hr {
     margin: 0.15em 0;
     border-radius: 0.5em;
     border: 0.1em solid var(--primary-color);
+    background-color: var(--accent-color2);
     appearance: none;
 }
 
