@@ -21,13 +21,14 @@ body{
 #form {
     margin-top: 10vh;
     background-color: var(--secondary-color);
-    width: 40%;
-    height: 80vh;
+    width: 90%;
+    max-width: 500px;
+    height: auto;
     display:flex;
     flex-direction: column;
     border-radius: 5em;
     padding: 2em;
-    box-shadow: 4px 4px 10px 20px var(--primary-color);
+    box-shadow: 4px 4px 10px var(--primary-color);
 }
 
 h1 {
@@ -82,4 +83,33 @@ label, button {
     align-self: center;
     margin: 0.5em;
     color: var(--primary-color);
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.5em;
+        margin: 0.5em 0.2em;
+    }
+
+    hr {
+        width: 100%;
+        margin: 0.3em 0;
+    }
+
+    #form {
+        margin-top: 5vh;
+        align-items: center;
+        border-radius: 2em;
+    }
+
+    a {
+        font-size: 0.8em;
+        text-align: center;
+        padding: 0 0.4em 0.4em 0.4em;
+    }
+
+    label, button {
+        width: 90%;
+        font-size: 0.8em;
+    }
 }
